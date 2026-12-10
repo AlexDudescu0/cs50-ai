@@ -21,7 +21,7 @@ My implementations for all 12 projects from Harvard's [CS50 AI](https://cs50.har
 
 ## Running a Project
 
-Each project directory is self-contained with its own dependencies and starter runner:
+Each project directory is self-contained with its own dependencies:
 
     cd 00-search/tictactoe
     pip install -r requirements.txt
